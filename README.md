@@ -3,7 +3,7 @@
 Proclama is a SaaS product I built that turns a church's weekly sermon into a week of
 social media content — posts, carousel, devotional, video script — while keeping the
 output faithful to that specific church's theology and voice. It's live at
-[useproclama.com.br](https://www.useproclama.com.br).
+[useproclama.com.br](https://www.useproclama.com.br/landing).
 
 This repo isn't the product source (that's closed, it's a paying product). It's the
 architecture writeup — the kind of thing I'd walk through in an interview.
